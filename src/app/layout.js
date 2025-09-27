@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono,Monomaniac_One } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -10,6 +10,12 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
+const monomaniacOne = Monomaniac_One({
+  variable: "--font-monomaniac-one", 
+
+  subsets: ['latin'],
+  weight: '400',
+});
 
 export const metadata = {
   title: "Create Next App",
@@ -19,8 +25,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${monomaniacOne.variable} antialiased`}
       >
         {children}
       </body>
